@@ -1,0 +1,6 @@
+@Lab10_LuzCama.Infrastructure_HostAddress = http://localhost:5139
+
+GET {{Lab10_LuzCama.Infrastructure_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###

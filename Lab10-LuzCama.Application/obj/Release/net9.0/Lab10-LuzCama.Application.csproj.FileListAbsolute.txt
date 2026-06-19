@@ -1,0 +1,15 @@
+C:\Users\Dev-Alexander\RiderProjects\Lab10-LuzCama\Lab10-LuzCama.Application\bin\Release\net9.0\Lab10-LuzCama.Application.deps.json
+C:\Users\Dev-Alexander\RiderProjects\Lab10-LuzCama\Lab10-LuzCama.Application\bin\Release\net9.0\Lab10-LuzCama.Application.dll
+C:\Users\Dev-Alexander\RiderProjects\Lab10-LuzCama\Lab10-LuzCama.Application\bin\Release\net9.0\Lab10-LuzCama.Application.pdb
+C:\Users\Dev-Alexander\RiderProjects\Lab10-LuzCama\Lab10-LuzCama.Application\bin\Release\net9.0\Lab10-LuzCama.Domain.dll
+C:\Users\Dev-Alexander\RiderProjects\Lab10-LuzCama\Lab10-LuzCama.Application\bin\Release\net9.0\Lab10-LuzCama.Domain.pdb
+C:\Users\Dev-Alexander\RiderProjects\Lab10-LuzCama\Lab10-LuzCama.Application\obj\Release\net9.0\Lab10-LuzCama.Application.csproj.AssemblyReference.cache
+C:\Users\Dev-Alexander\RiderProjects\Lab10-LuzCama\Lab10-LuzCama.Application\obj\Release\net9.0\Lab10-LuzCama.Application.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Dev-Alexander\RiderProjects\Lab10-LuzCama\Lab10-LuzCama.Application\obj\Release\net9.0\Lab10-LuzCama.Application.AssemblyInfoInputs.cache
+C:\Users\Dev-Alexander\RiderProjects\Lab10-LuzCama\Lab10-LuzCama.Application\obj\Release\net9.0\Lab10-LuzCama.Application.AssemblyInfo.cs
+C:\Users\Dev-Alexander\RiderProjects\Lab10-LuzCama\Lab10-LuzCama.Application\obj\Release\net9.0\Lab10-LuzCama.Application.csproj.CoreCompileInputs.cache
+C:\Users\Dev-Alexander\RiderProjects\Lab10-LuzCama\Lab10-LuzCama.Application\obj\Release\net9.0\Lab10-Lu.05420EE1.Up2Date
+C:\Users\Dev-Alexander\RiderProjects\Lab10-LuzCama\Lab10-LuzCama.Application\obj\Release\net9.0\Lab10-LuzCama.Application.dll
+C:\Users\Dev-Alexander\RiderProjects\Lab10-LuzCama\Lab10-LuzCama.Application\obj\Release\net9.0\refint\Lab10-LuzCama.Application.dll
+C:\Users\Dev-Alexander\RiderProjects\Lab10-LuzCama\Lab10-LuzCama.Application\obj\Release\net9.0\Lab10-LuzCama.Application.pdb
+C:\Users\Dev-Alexander\RiderProjects\Lab10-LuzCama\Lab10-LuzCama.Application\obj\Release\net9.0\ref\Lab10-LuzCama.Application.dll

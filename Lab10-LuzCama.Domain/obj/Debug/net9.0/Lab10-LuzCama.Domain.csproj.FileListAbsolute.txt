@@ -1,0 +1,12 @@
+C:\Users\Dev-Alexander\RiderProjects\Lab10-LuzCama\Lab10-LuzCama.Domain\bin\Debug\net9.0\Lab10-LuzCama.Domain.deps.json
+C:\Users\Dev-Alexander\RiderProjects\Lab10-LuzCama\Lab10-LuzCama.Domain\bin\Debug\net9.0\Lab10-LuzCama.Domain.dll
+C:\Users\Dev-Alexander\RiderProjects\Lab10-LuzCama\Lab10-LuzCama.Domain\bin\Debug\net9.0\Lab10-LuzCama.Domain.pdb
+C:\Users\Dev-Alexander\RiderProjects\Lab10-LuzCama\Lab10-LuzCama.Domain\obj\Debug\net9.0\Lab10-LuzCama.Domain.csproj.AssemblyReference.cache
+C:\Users\Dev-Alexander\RiderProjects\Lab10-LuzCama\Lab10-LuzCama.Domain\obj\Debug\net9.0\Lab10-LuzCama.Domain.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Dev-Alexander\RiderProjects\Lab10-LuzCama\Lab10-LuzCama.Domain\obj\Debug\net9.0\Lab10-LuzCama.Domain.AssemblyInfoInputs.cache
+C:\Users\Dev-Alexander\RiderProjects\Lab10-LuzCama\Lab10-LuzCama.Domain\obj\Debug\net9.0\Lab10-LuzCama.Domain.AssemblyInfo.cs
+C:\Users\Dev-Alexander\RiderProjects\Lab10-LuzCama\Lab10-LuzCama.Domain\obj\Debug\net9.0\Lab10-LuzCama.Domain.csproj.CoreCompileInputs.cache
+C:\Users\Dev-Alexander\RiderProjects\Lab10-LuzCama\Lab10-LuzCama.Domain\obj\Debug\net9.0\Lab10-LuzCama.Domain.dll
+C:\Users\Dev-Alexander\RiderProjects\Lab10-LuzCama\Lab10-LuzCama.Domain\obj\Debug\net9.0\refint\Lab10-LuzCama.Domain.dll
+C:\Users\Dev-Alexander\RiderProjects\Lab10-LuzCama\Lab10-LuzCama.Domain\obj\Debug\net9.0\Lab10-LuzCama.Domain.pdb
+C:\Users\Dev-Alexander\RiderProjects\Lab10-LuzCama\Lab10-LuzCama.Domain\obj\Debug\net9.0\ref\Lab10-LuzCama.Domain.dll

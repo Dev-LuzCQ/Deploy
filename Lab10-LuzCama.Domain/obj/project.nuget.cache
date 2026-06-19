@@ -1,0 +1,14 @@
+{
+  "version": 2,
+  "dgSpecHash": "ax97E5BJVOI=",
+  "success": true,
+  "projectFilePath": "C:\\Users\\Dev-Alexander\\RiderProjects\\Lab10-LuzCama\\Lab10-LuzCama.Domain\\Lab10-LuzCama.Domain.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\Dev-Alexander\\.nuget\\packages\\microsoft.openapi\\1.6.25\\microsoft.openapi.1.6.25.nupkg.sha512",
+    "C:\\Users\\Dev-Alexander\\.nuget\\packages\\swashbuckle.aspnetcore.swagger\\9.0.6\\swashbuckle.aspnetcore.swagger.9.0.6.nupkg.sha512",
+    "C:\\Users\\Dev-Alexander\\.nuget\\packages\\microsoft.netcore.app.ref\\9.0.14\\microsoft.netcore.app.ref.9.0.14.nupkg.sha512",
+    "C:\\Users\\Dev-Alexander\\.nuget\\packages\\microsoft.windowsdesktop.app.ref\\9.0.14\\microsoft.windowsdesktop.app.ref.9.0.14.nupkg.sha512",
+    "C:\\Users\\Dev-Alexander\\.nuget\\packages\\microsoft.aspnetcore.app.ref\\9.0.14\\microsoft.aspnetcore.app.ref.9.0.14.nupkg.sha512"
+  ],
+  "logs": []
+}
