@@ -14,5 +14,5 @@ RUN dotnet publish "Lab10-LuzCama.Infrastructure.csproj" -c Release -o /app/publ
 
 FROM base AS final
 WORKDIR /app
-COPY --from=publish /app/publish .
+COPY --from=build /app/publish .
 ENTRYPOINT ["dotnet", "Lab10-LuzCama.Infrastructure.dll"]
